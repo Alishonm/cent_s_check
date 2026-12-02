@@ -43,6 +43,16 @@
    "state": "NOT LONGER AVAILABLE",
    "date": "17/12/2026"
   },
+  "22f99d25effaff39": {
+   "format": "CENT@HOME",
+   "university": "Università Ca' Foscari Venezia",
+   "region": "VENETO",
+   "city": "VENEZIA",
+   "deadline": "11/12/2026",
+   "seats": "---",
+   "state": "NOT LONGER AVAILABLE",
+   "date": "17/12/2026"
+  },
   "2a62d16df40ca8de": {
    "format": "CENT@HOME",
    "university": "Sapienza Università di Roma",
@@ -69,7 +79,7 @@
   {
    "id": 14,
    "text": "🆕 تاریخ آزمون جدید CEnT-S پیدا شد!\n\nFormat: CENT@UNI\nUniversity: Universita' degli studi di Trieste\nRegion: FRIULI-VENEZIA GIULIA\nCity: TRIESTE\nExam Date: 26/11/2026\nBooking Deadline: 20/11/2026\nAvailable Seats: 152\nStatus: AVAILABLE SEATS\n✅ ثبت‌نام در حال حاضر باز به نظر می‌رسد.\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
-   "tries": 81,
+   "tries": 82,
    "silent": false
   },
   {
@@ -761,9 +771,15 @@
    "text": "🔔 تعداد صندلی‌ها (Seats) تغییر کرد!\n\nUniversity: Universita' degli studi di Messina\nFormat: CENT@UNI\nCity: MESSINA\nExam Date: 17/12/2026\n\nPrevious seats: 2\nNew seats: ---\nPrevious status: AVAILABLE SEATS\nNew status: NOT LONGER AVAILABLE\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
    "tries": 0,
    "silent": false
+  },
+  {
+   "id": 130,
+   "text": "🆕 تاریخ آزمون جدید CEnT-S پیدا شد!\n\nFormat: CENT@HOME\nUniversity: Università Ca' Foscari Venezia\nRegion: VENETO\nCity: VENEZIA\nExam Date: 17/12/2026\nBooking Deadline: 11/12/2026\nAvailable Seats: ---\nStatus: NOT LONGER AVAILABLE\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
   }
  ],
- "next_id": 130,
+ "next_id": 131,
  "pending_empty": 0,
  "consecutive_failures": 0,
  "last_error_notice": null,
