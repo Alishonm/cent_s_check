@@ -19,7 +19,7 @@
    "region": "SICILIA",
    "city": "MESSINA",
    "deadline": "11/12/2026",
-   "seats": "1",
+   "seats": "4",
    "state": "AVAILABLE SEATS",
    "date": "17/12/2026"
   },
@@ -82,6 +82,16 @@
    "seats": "---",
    "state": "NOT LONGER AVAILABLE",
    "date": "12/01/2027"
+  },
+  "8be35fd77458e399": {
+   "format": "CENT@UNI",
+   "university": "Politecnico di Torino",
+   "region": "UZBEKISTAN",
+   "city": "TASHKENT",
+   "deadline": "06/01/2027",
+   "seats": "11",
+   "state": "AVAILABLE SEATS",
+   "date": "12/01/2027"
   }
  },
  "last_success": null,
@@ -89,7 +99,7 @@
   {
    "id": 14,
    "text": "🆕 تاریخ آزمون جدید CEnT-S پیدا شد!\n\nFormat: CENT@UNI\nUniversity: Universita' degli studi di Trieste\nRegion: FRIULI-VENEZIA GIULIA\nCity: TRIESTE\nExam Date: 26/11/2026\nBooking Deadline: 20/11/2026\nAvailable Seats: 152\nStatus: AVAILABLE SEATS\n✅ ثبت‌نام در حال حاضر باز به نظر می‌رسد.\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
-   "tries": 85,
+   "tries": 86,
    "silent": false
   },
   {
@@ -799,9 +809,21 @@
    "text": "🟢 ثبت‌نام برای این آزمون باز شد!\n\nUniversity: Universita' degli studi di Messina\nFormat: CENT@UNI\nCity: MESSINA\nExam Date: 17/12/2026\n\nPrevious seats: ---\nNew seats: 1\nPrevious status: NOT LONGER AVAILABLE\nNew status: AVAILABLE SEATS\nBooking Deadline: 11/12/2026\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
    "tries": 0,
    "silent": false
+  },
+  {
+   "id": 133,
+   "text": "🆕 تاریخ آزمون جدید CEnT-S پیدا شد!\n\nFormat: CENT@UNI\nUniversity: Politecnico di Torino\nRegion: UZBEKISTAN\nCity: TASHKENT\nExam Date: 12/01/2027\nBooking Deadline: 06/01/2027\nAvailable Seats: 11\nStatus: AVAILABLE SEATS\n✅ ثبت‌نام در حال حاضر باز به نظر می‌رسد.\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
+  },
+  {
+   "id": 134,
+   "text": "🔔 تعداد صندلی‌ها (Seats) تغییر کرد!\n\nUniversity: Universita' degli studi di Messina\nFormat: CENT@UNI\nCity: MESSINA\nExam Date: 17/12/2026\n\nPrevious seats: 1\nNew seats: 4\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
   }
  ],
- "next_id": 133,
+ "next_id": 135,
  "pending_empty": 0,
  "consecutive_failures": 0,
  "last_error_notice": null,
