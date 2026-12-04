@@ -19,8 +19,8 @@
    "region": "SICILIA",
    "city": "MESSINA",
    "deadline": "11/12/2026",
-   "seats": "---",
-   "state": "NOT LONGER AVAILABLE",
+   "seats": "1",
+   "state": "AVAILABLE SEATS",
    "date": "17/12/2026"
   },
   "1a7925dccd15b96e": {
@@ -38,6 +38,16 @@
    "university": "Politecnico di Milano",
    "region": "LOMBARDIA",
    "city": "MILANO",
+   "deadline": "11/12/2026",
+   "seats": "---",
+   "state": "NOT LONGER AVAILABLE",
+   "date": "17/12/2026"
+  },
+  "666d9997ec185ea9": {
+   "format": "CENT@HOME",
+   "university": "Università degli studi di Padova",
+   "region": "VENETO",
+   "city": "PADOVA",
    "deadline": "11/12/2026",
    "seats": "---",
    "state": "NOT LONGER AVAILABLE",
@@ -79,7 +89,7 @@
   {
    "id": 14,
    "text": "🆕 تاریخ آزمون جدید CEnT-S پیدا شد!\n\nFormat: CENT@UNI\nUniversity: Universita' degli studi di Trieste\nRegion: FRIULI-VENEZIA GIULIA\nCity: TRIESTE\nExam Date: 26/11/2026\nBooking Deadline: 20/11/2026\nAvailable Seats: 152\nStatus: AVAILABLE SEATS\n✅ ثبت‌نام در حال حاضر باز به نظر می‌رسد.\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
-   "tries": 84,
+   "tries": 85,
    "silent": false
   },
   {
@@ -777,9 +787,21 @@
    "text": "🆕 تاریخ آزمون جدید CEnT-S پیدا شد!\n\nFormat: CENT@HOME\nUniversity: Università Ca' Foscari Venezia\nRegion: VENETO\nCity: VENEZIA\nExam Date: 17/12/2026\nBooking Deadline: 11/12/2026\nAvailable Seats: ---\nStatus: NOT LONGER AVAILABLE\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
    "tries": 0,
    "silent": false
+  },
+  {
+   "id": 131,
+   "text": "🆕 تاریخ آزمون جدید CEnT-S پیدا شد!\n\nFormat: CENT@HOME\nUniversity: Università degli studi di Padova\nRegion: VENETO\nCity: PADOVA\nExam Date: 17/12/2026\nBooking Deadline: 11/12/2026\nAvailable Seats: ---\nStatus: NOT LONGER AVAILABLE\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
+  },
+  {
+   "id": 132,
+   "text": "🟢 ثبت‌نام برای این آزمون باز شد!\n\nUniversity: Universita' degli studi di Messina\nFormat: CENT@UNI\nCity: MESSINA\nExam Date: 17/12/2026\n\nPrevious seats: ---\nNew seats: 1\nPrevious status: NOT LONGER AVAILABLE\nNew status: AVAILABLE SEATS\nBooking Deadline: 11/12/2026\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
   }
  ],
- "next_id": 131,
+ "next_id": 133,
  "pending_empty": 0,
  "consecutive_failures": 0,
  "last_error_notice": null,
