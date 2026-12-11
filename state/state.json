@@ -9,8 +9,8 @@
    "region": "LAZIO",
    "city": "ROMA",
    "deadline": "11/12/2026",
-   "seats": "---",
-   "state": "NOT LONGER AVAILABLE",
+   "seats": "0",
+   "state": "BOOKINGS CLOSED",
    "date": "17/12/2026"
   },
   "5c59e0775e6c5660": {
@@ -19,8 +19,8 @@
    "region": "SICILIA",
    "city": "MESSINA",
    "deadline": "11/12/2026",
-   "seats": "---",
-   "state": "NOT LONGER AVAILABLE",
+   "seats": "0",
+   "state": "BOOKINGS CLOSED",
    "date": "17/12/2026"
   },
   "1a7925dccd15b96e": {
@@ -29,8 +29,8 @@
    "region": "LAZIO",
    "city": "ROMA",
    "deadline": "11/12/2026",
-   "seats": "---",
-   "state": "NOT LONGER AVAILABLE",
+   "seats": "0",
+   "state": "BOOKINGS CLOSED",
    "date": "17/12/2026"
   },
   "59d0267a6364234b": {
@@ -39,8 +39,8 @@
    "region": "LOMBARDIA",
    "city": "MILANO",
    "deadline": "11/12/2026",
-   "seats": "---",
-   "state": "NOT LONGER AVAILABLE",
+   "seats": "0",
+   "state": "BOOKINGS CLOSED",
    "date": "17/12/2026"
   },
   "666d9997ec185ea9": {
@@ -49,8 +49,8 @@
    "region": "VENETO",
    "city": "PADOVA",
    "deadline": "11/12/2026",
-   "seats": "---",
-   "state": "NOT LONGER AVAILABLE",
+   "seats": "0",
+   "state": "BOOKINGS CLOSED",
    "date": "17/12/2026"
   },
   "22f99d25effaff39": {
@@ -59,8 +59,8 @@
    "region": "VENETO",
    "city": "VENEZIA",
    "deadline": "11/12/2026",
-   "seats": "---",
-   "state": "NOT LONGER AVAILABLE",
+   "seats": "0",
+   "state": "BOOKINGS CLOSED",
    "date": "17/12/2026"
   },
   "2a62d16df40ca8de": {
@@ -109,7 +109,7 @@
   {
    "id": 14,
    "text": "🆕 تاریخ آزمون جدید CEnT-S پیدا شد!\n\nFormat: CENT@UNI\nUniversity: Universita' degli studi di Trieste\nRegion: FRIULI-VENEZIA GIULIA\nCity: TRIESTE\nExam Date: 26/11/2026\nBooking Deadline: 20/11/2026\nAvailable Seats: 152\nStatus: AVAILABLE SEATS\n✅ ثبت‌نام در حال حاضر باز به نظر می‌رسد.\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
-   "tries": 101,
+   "tries": 102,
    "silent": false
   },
   {
@@ -903,9 +903,45 @@
    "text": "🔔 تعداد صندلی‌ها (Seats) تغییر کرد!\n\nUniversity: Universita' degli studi di Messina\nFormat: CENT@UNI\nCity: MESSINA\nExam Date: 17/12/2026\n\nPrevious seats: 3\nNew seats: ---\nPrevious status: AVAILABLE SEATS\nNew status: NOT LONGER AVAILABLE\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
    "tries": 0,
    "silent": false
+  },
+  {
+   "id": 147,
+   "text": "🔔 تعداد صندلی‌ها (Seats) تغییر کرد!\n\nUniversity: Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche\nFormat: CENT@UNI\nCity: ROMA\nExam Date: 17/12/2026\n\nPrevious seats: ---\nNew seats: 0\nPrevious status: NOT LONGER AVAILABLE\nNew status: BOOKINGS CLOSED\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
+  },
+  {
+   "id": 148,
+   "text": "🔔 تعداد صندلی‌ها (Seats) تغییر کرد!\n\nUniversity: Universita' degli studi di Messina\nFormat: CENT@UNI\nCity: MESSINA\nExam Date: 17/12/2026\n\nPrevious seats: ---\nNew seats: 0\nPrevious status: NOT LONGER AVAILABLE\nNew status: BOOKINGS CLOSED\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
+  },
+  {
+   "id": 149,
+   "text": "🔔 تعداد صندلی‌ها (Seats) تغییر کرد!\n\nUniversity: Sapienza Università di Roma\nFormat: CENT@HOME\nCity: ROMA\nExam Date: 17/12/2026\n\nPrevious seats: ---\nNew seats: 0\nPrevious status: NOT LONGER AVAILABLE\nNew status: BOOKINGS CLOSED\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
+  },
+  {
+   "id": 150,
+   "text": "🔔 تعداد صندلی‌ها (Seats) تغییر کرد!\n\nUniversity: Politecnico di Milano\nFormat: CENT@HOME\nCity: MILANO\nExam Date: 17/12/2026\n\nPrevious seats: ---\nNew seats: 0\nPrevious status: NOT LONGER AVAILABLE\nNew status: BOOKINGS CLOSED\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
+  },
+  {
+   "id": 151,
+   "text": "🔔 تعداد صندلی‌ها (Seats) تغییر کرد!\n\nUniversity: Università degli studi di Padova\nFormat: CENT@HOME\nCity: PADOVA\nExam Date: 17/12/2026\n\nPrevious seats: ---\nNew seats: 0\nPrevious status: NOT LONGER AVAILABLE\nNew status: BOOKINGS CLOSED\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
+  },
+  {
+   "id": 152,
+   "text": "🔔 تعداد صندلی‌ها (Seats) تغییر کرد!\n\nUniversity: Università Ca' Foscari Venezia\nFormat: CENT@HOME\nCity: VENEZIA\nExam Date: 17/12/2026\n\nPrevious seats: ---\nNew seats: 0\nPrevious status: NOT LONGER AVAILABLE\nNew status: BOOKINGS CLOSED\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
   }
  ],
- "next_id": 147,
+ "next_id": 153,
  "pending_empty": 0,
  "consecutive_failures": 0,
  "last_error_notice": null,
