@@ -3,66 +3,6 @@
  "initialized": true,
  "url": "https://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
  "sessions": {
-  "2a178881612bf8b2": {
-   "format": "CENT@UNI",
-   "university": "Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche",
-   "region": "LAZIO",
-   "city": "ROMA",
-   "deadline": "11/12/2026",
-   "seats": "0",
-   "state": "BOOKINGS CLOSED",
-   "date": "17/12/2026"
-  },
-  "5c59e0775e6c5660": {
-   "format": "CENT@UNI",
-   "university": "Universita' degli studi di Messina",
-   "region": "SICILIA",
-   "city": "MESSINA",
-   "deadline": "11/12/2026",
-   "seats": "0",
-   "state": "BOOKINGS CLOSED",
-   "date": "17/12/2026"
-  },
-  "1a7925dccd15b96e": {
-   "format": "CENT@HOME",
-   "university": "Sapienza Università di Roma",
-   "region": "LAZIO",
-   "city": "ROMA",
-   "deadline": "11/12/2026",
-   "seats": "9",
-   "state": "BOOKINGS CLOSED",
-   "date": "17/12/2026"
-  },
-  "59d0267a6364234b": {
-   "format": "CENT@HOME",
-   "university": "Politecnico di Milano",
-   "region": "LOMBARDIA",
-   "city": "MILANO",
-   "deadline": "11/12/2026",
-   "seats": "23",
-   "state": "BOOKINGS CLOSED",
-   "date": "17/12/2026"
-  },
-  "666d9997ec185ea9": {
-   "format": "CENT@HOME",
-   "university": "Università degli studi di Padova",
-   "region": "VENETO",
-   "city": "PADOVA",
-   "deadline": "11/12/2026",
-   "seats": "0",
-   "state": "BOOKINGS CLOSED",
-   "date": "17/12/2026"
-  },
-  "22f99d25effaff39": {
-   "format": "CENT@HOME",
-   "university": "Università Ca' Foscari Venezia",
-   "region": "VENETO",
-   "city": "VENEZIA",
-   "deadline": "11/12/2026",
-   "seats": "1",
-   "state": "BOOKINGS CLOSED",
-   "date": "17/12/2026"
-  },
   "2a62d16df40ca8de": {
    "format": "CENT@HOME",
    "university": "Sapienza Università di Roma",
@@ -78,6 +18,16 @@
    "university": "Politecnico di Milano",
    "region": "LOMBARDIA",
    "city": "MILANO",
+   "deadline": "06/01/2027",
+   "seats": "---",
+   "state": "NOT LONGER AVAILABLE",
+   "date": "12/01/2027"
+  },
+  "a5164cd380b48bca": {
+   "format": "CENT@HOME",
+   "university": "Università degli studi di Brescia",
+   "region": "LOMBARDIA",
+   "city": "BRESCIA",
    "deadline": "06/01/2027",
    "seats": "---",
    "state": "NOT LONGER AVAILABLE",
@@ -119,7 +69,7 @@
   {
    "id": 14,
    "text": "🆕 تاریخ آزمون جدید CEnT-S پیدا شد!\n\nFormat: CENT@UNI\nUniversity: Universita' degli studi di Trieste\nRegion: FRIULI-VENEZIA GIULIA\nCity: TRIESTE\nExam Date: 26/11/2026\nBooking Deadline: 20/11/2026\nAvailable Seats: 152\nStatus: AVAILABLE SEATS\n✅ ثبت‌نام در حال حاضر باز به نظر می‌رسد.\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
-   "tries": 116,
+   "tries": 117,
    "silent": false
   },
   {
@@ -979,10 +929,16 @@
    "text": "🔔 تعداد صندلی‌ها (Seats) تغییر کرد!\n\nUniversity: Università Ca' Foscari Venezia\nFormat: CENT@HOME\nCity: VENEZIA\nExam Date: 17/12/2026\n\nPrevious seats: 0\nNew seats: 1\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
    "tries": 0,
    "silent": false
+  },
+  {
+   "id": 158,
+   "text": "🆕 تاریخ آزمون جدید CEnT-S پیدا شد!\n\nFormat: CENT@HOME\nUniversity: Università degli studi di Brescia\nRegion: LOMBARDIA\nCity: BRESCIA\nExam Date: 12/01/2027\nBooking Deadline: 06/01/2027\nAvailable Seats: ---\nStatus: NOT LONGER AVAILABLE\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
   }
  ],
- "next_id": 158,
- "pending_empty": 1,
+ "next_id": 159,
+ "pending_empty": 0,
  "consecutive_failures": 0,
  "last_error_notice": null,
  "error_active": false
