@@ -43,6 +43,16 @@
    "state": "NOT LONGER AVAILABLE",
    "date": "12/01/2027"
   },
+  "ac9f035d7b7da726": {
+   "format": "CENT@UNI",
+   "university": "Università Degli Studi Di Napoli Federico II",
+   "region": "CAMPANIA",
+   "city": "NAPOLI",
+   "deadline": "06/01/2027",
+   "seats": "---",
+   "state": "NOT LONGER AVAILABLE",
+   "date": "12/01/2027"
+  },
   "3d042ff90a5b0416": {
    "format": "CENT@UNI",
    "university": "Universita' Degli Studi di Trieste",
@@ -79,7 +89,7 @@
   {
    "id": 14,
    "text": "🆕 تاریخ آزمون جدید CEnT-S پیدا شد!\n\nFormat: CENT@UNI\nUniversity: Universita' degli studi di Trieste\nRegion: FRIULI-VENEZIA GIULIA\nCity: TRIESTE\nExam Date: 26/11/2026\nBooking Deadline: 20/11/2026\nAvailable Seats: 152\nStatus: AVAILABLE SEATS\n✅ ثبت‌نام در حال حاضر باز به نظر می‌رسد.\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
-   "tries": 133,
+   "tries": 134,
    "silent": false
   },
   {
@@ -951,9 +961,15 @@
    "text": "🆕 تاریخ آزمون جدید CEnT-S پیدا شد!\n\nFormat: CENT@HOME\nUniversity: Università Ca' Foscari Venezia\nRegion: VENETO\nCity: VENEZIA\nExam Date: 12/01/2027\nBooking Deadline: 06/01/2027\nAvailable Seats: ---\nStatus: NOT LONGER AVAILABLE\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
    "tries": 0,
    "silent": false
+  },
+  {
+   "id": 160,
+   "text": "🆕 تاریخ آزمون جدید CEnT-S پیدا شد!\n\nFormat: CENT@UNI\nUniversity: Università Degli Studi Di Napoli Federico II\nRegion: CAMPANIA\nCity: NAPOLI\nExam Date: 12/01/2027\nBooking Deadline: 06/01/2027\nAvailable Seats: ---\nStatus: NOT LONGER AVAILABLE\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
   }
  ],
- "next_id": 160,
+ "next_id": 161,
  "pending_empty": 0,
  "consecutive_failures": 0,
  "last_error_notice": null,
