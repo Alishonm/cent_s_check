@@ -20,6 +20,16 @@
    "city": "MILANO",
    "deadline": "06/01/2027",
    "seats": "---",
+   "state": "NOT BOOKABLE",
+   "date": "12/01/2027"
+  },
+  "3b49d3a9c7d21e16": {
+   "format": "CENT@HOME",
+   "university": "Università degli studi di Padova",
+   "region": "VENETO",
+   "city": "PADOVA",
+   "deadline": "06/01/2027",
+   "seats": "---",
    "state": "NOT LONGER AVAILABLE",
    "date": "12/01/2027"
   },
@@ -89,7 +99,7 @@
   {
    "id": 14,
    "text": "🆕 تاریخ آزمون جدید CEnT-S پیدا شد!\n\nFormat: CENT@UNI\nUniversity: Universita' degli studi di Trieste\nRegion: FRIULI-VENEZIA GIULIA\nCity: TRIESTE\nExam Date: 26/11/2026\nBooking Deadline: 20/11/2026\nAvailable Seats: 152\nStatus: AVAILABLE SEATS\n✅ ثبت‌نام در حال حاضر باز به نظر می‌رسد.\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
-   "tries": 136,
+   "tries": 137,
    "silent": false
   },
   {
@@ -967,9 +977,21 @@
    "text": "🆕 تاریخ آزمون جدید CEnT-S پیدا شد!\n\nFormat: CENT@UNI\nUniversity: Università Degli Studi Di Napoli Federico II\nRegion: CAMPANIA\nCity: NAPOLI\nExam Date: 12/01/2027\nBooking Deadline: 06/01/2027\nAvailable Seats: ---\nStatus: NOT LONGER AVAILABLE\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
    "tries": 0,
    "silent": false
+  },
+  {
+   "id": 161,
+   "text": "🆕 تاریخ آزمون جدید CEnT-S پیدا شد!\n\nFormat: CENT@HOME\nUniversity: Università degli studi di Padova\nRegion: VENETO\nCity: PADOVA\nExam Date: 12/01/2027\nBooking Deadline: 06/01/2027\nAvailable Seats: ---\nStatus: NOT LONGER AVAILABLE\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
+  },
+  {
+   "id": 162,
+   "text": "🔔 وضعیت ثبت‌نام تغییر کرد!\n\nUniversity: Politecnico di Milano\nFormat: CENT@HOME\nCity: MILANO\nExam Date: 12/01/2027\n\nPrevious status: NOT LONGER AVAILABLE\nNew status: NOT BOOKABLE\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
   }
  ],
- "next_id": 161,
+ "next_id": 163,
  "pending_empty": 0,
  "consecutive_failures": 0,
  "last_error_notice": null,
