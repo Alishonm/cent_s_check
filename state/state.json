@@ -3,6 +3,16 @@
  "initialized": true,
  "url": "https://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
  "sessions": {
+  "5651ac7dd26dcd2b": {
+   "format": "CENT@HOME",
+   "university": "Università degli studi della Campania",
+   "region": "CAMPANIA",
+   "city": "CASERTA",
+   "deadline": "06/01/2027",
+   "seats": "---",
+   "state": "NOT LONGER AVAILABLE",
+   "date": "12/01/2027"
+  },
   "2a62d16df40ca8de": {
    "format": "CENT@HOME",
    "university": "Sapienza Università di Roma",
@@ -99,7 +109,7 @@
   {
    "id": 14,
    "text": "🆕 تاریخ آزمون جدید CEnT-S پیدا شد!\n\nFormat: CENT@UNI\nUniversity: Universita' degli studi di Trieste\nRegion: FRIULI-VENEZIA GIULIA\nCity: TRIESTE\nExam Date: 26/11/2026\nBooking Deadline: 20/11/2026\nAvailable Seats: 152\nStatus: AVAILABLE SEATS\n✅ ثبت‌نام در حال حاضر باز به نظر می‌رسد.\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
-   "tries": 140,
+   "tries": 141,
    "silent": false
   },
   {
@@ -989,9 +999,15 @@
    "text": "🔔 وضعیت ثبت‌نام تغییر کرد!\n\nUniversity: Politecnico di Milano\nFormat: CENT@HOME\nCity: MILANO\nExam Date: 12/01/2027\n\nPrevious status: NOT LONGER AVAILABLE\nNew status: NOT BOOKABLE\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
    "tries": 0,
    "silent": false
+  },
+  {
+   "id": 163,
+   "text": "🆕 تاریخ آزمون جدید CEnT-S پیدا شد!\n\nFormat: CENT@HOME\nUniversity: Università degli studi della Campania\nRegion: CAMPANIA\nCity: CASERTA\nExam Date: 12/01/2027\nBooking Deadline: 06/01/2027\nAvailable Seats: ---\nStatus: NOT LONGER AVAILABLE\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
   }
  ],
- "next_id": 163,
+ "next_id": 164,
  "pending_empty": 0,
  "consecutive_failures": 0,
  "last_error_notice": null,
