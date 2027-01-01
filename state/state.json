@@ -8,7 +8,7 @@
    "university": "Università degli studi della Campania",
    "region": "CAMPANIA",
    "city": "CASERTA",
-   "deadline": "06/01/2027",
+   "deadline": "07/01/2027",
    "seats": "---",
    "state": "NOT LONGER AVAILABLE",
    "date": "12/01/2027"
@@ -18,7 +18,7 @@
    "university": "Sapienza Università di Roma",
    "region": "LAZIO",
    "city": "ROMA",
-   "deadline": "06/01/2027",
+   "deadline": "07/01/2027",
    "seats": "---",
    "state": "NOT LONGER AVAILABLE",
    "date": "12/01/2027"
@@ -28,7 +28,7 @@
    "university": "Politecnico di Milano",
    "region": "LOMBARDIA",
    "city": "MILANO",
-   "deadline": "06/01/2027",
+   "deadline": "07/01/2027",
    "seats": "---",
    "state": "NOT BOOKABLE",
    "date": "12/01/2027"
@@ -38,7 +38,7 @@
    "university": "Università degli studi di Padova",
    "region": "VENETO",
    "city": "PADOVA",
-   "deadline": "06/01/2027",
+   "deadline": "07/01/2027",
    "seats": "---",
    "state": "NOT LONGER AVAILABLE",
    "date": "12/01/2027"
@@ -48,7 +48,7 @@
    "university": "Università degli studi di Brescia",
    "region": "LOMBARDIA",
    "city": "BRESCIA",
-   "deadline": "06/01/2027",
+   "deadline": "07/01/2027",
    "seats": "---",
    "state": "NOT LONGER AVAILABLE",
    "date": "12/01/2027"
@@ -58,7 +58,7 @@
    "university": "Università Ca' Foscari Venezia",
    "region": "VENETO",
    "city": "VENEZIA",
-   "deadline": "06/01/2027",
+   "deadline": "07/01/2027",
    "seats": "---",
    "state": "NOT LONGER AVAILABLE",
    "date": "12/01/2027"
@@ -68,7 +68,7 @@
    "university": "Università Degli Studi Di Napoli Federico II",
    "region": "CAMPANIA",
    "city": "NAPOLI",
-   "deadline": "06/01/2027",
+   "deadline": "07/01/2027",
    "seats": "---",
    "state": "NOT LONGER AVAILABLE",
    "date": "12/01/2027"
@@ -78,7 +78,7 @@
    "university": "Universita' Degli Studi di Trieste",
    "region": "FRIULI-VENEZIA GIULIA",
    "city": "TRIESTE",
-   "deadline": "06/01/2027",
+   "deadline": "07/01/2027",
    "seats": "---",
    "state": "NOT LONGER AVAILABLE",
    "date": "12/01/2027"
@@ -88,7 +88,7 @@
    "university": "Politecnico di Torino",
    "region": "PIEMONTE",
    "city": "TORINO",
-   "deadline": "06/01/2027",
+   "deadline": "07/01/2027",
    "seats": "---",
    "state": "NOT LONGER AVAILABLE",
    "date": "12/01/2027"
@@ -98,7 +98,7 @@
    "university": "Politecnico di Torino",
    "region": "UZBEKISTAN",
    "city": "TASHKENT",
-   "deadline": "06/01/2027",
+   "deadline": "07/01/2027",
    "seats": "---",
    "state": "NOT LONGER AVAILABLE",
    "date": "12/01/2027"
@@ -109,7 +109,7 @@
   {
    "id": 14,
    "text": "🆕 تاریخ آزمون جدید CEnT-S پیدا شد!\n\nFormat: CENT@UNI\nUniversity: Universita' degli studi di Trieste\nRegion: FRIULI-VENEZIA GIULIA\nCity: TRIESTE\nExam Date: 26/11/2026\nBooking Deadline: 20/11/2026\nAvailable Seats: 152\nStatus: AVAILABLE SEATS\n✅ ثبت‌نام در حال حاضر باز به نظر می‌رسد.\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
-   "tries": 173,
+   "tries": 174,
    "silent": false
   },
   {
@@ -1005,9 +1005,69 @@
    "text": "🆕 تاریخ آزمون جدید CEnT-S پیدا شد!\n\nFormat: CENT@HOME\nUniversity: Università degli studi della Campania\nRegion: CAMPANIA\nCity: CASERTA\nExam Date: 12/01/2027\nBooking Deadline: 06/01/2027\nAvailable Seats: ---\nStatus: NOT LONGER AVAILABLE\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
    "tries": 0,
    "silent": false
+  },
+  {
+   "id": 164,
+   "text": "⚠️ مهلت ثبت‌نام تغییر کرد!\n\nUniversity: Università degli studi della Campania\nFormat: CENT@HOME\nCity: CASERTA\nExam Date: 12/01/2027\n\nPrevious deadline: 06/01/2027\nNew deadline: 07/01/2027\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
+  },
+  {
+   "id": 165,
+   "text": "⚠️ مهلت ثبت‌نام تغییر کرد!\n\nUniversity: Sapienza Università di Roma\nFormat: CENT@HOME\nCity: ROMA\nExam Date: 12/01/2027\n\nPrevious deadline: 06/01/2027\nNew deadline: 07/01/2027\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
+  },
+  {
+   "id": 166,
+   "text": "⚠️ مهلت ثبت‌نام تغییر کرد!\n\nUniversity: Politecnico di Milano\nFormat: CENT@HOME\nCity: MILANO\nExam Date: 12/01/2027\n\nPrevious deadline: 06/01/2027\nNew deadline: 07/01/2027\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
+  },
+  {
+   "id": 167,
+   "text": "⚠️ مهلت ثبت‌نام تغییر کرد!\n\nUniversity: Università degli studi di Padova\nFormat: CENT@HOME\nCity: PADOVA\nExam Date: 12/01/2027\n\nPrevious deadline: 06/01/2027\nNew deadline: 07/01/2027\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
+  },
+  {
+   "id": 168,
+   "text": "⚠️ مهلت ثبت‌نام تغییر کرد!\n\nUniversity: Università degli studi di Brescia\nFormat: CENT@HOME\nCity: BRESCIA\nExam Date: 12/01/2027\n\nPrevious deadline: 06/01/2027\nNew deadline: 07/01/2027\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
+  },
+  {
+   "id": 169,
+   "text": "⚠️ مهلت ثبت‌نام تغییر کرد!\n\nUniversity: Università Ca' Foscari Venezia\nFormat: CENT@HOME\nCity: VENEZIA\nExam Date: 12/01/2027\n\nPrevious deadline: 06/01/2027\nNew deadline: 07/01/2027\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
+  },
+  {
+   "id": 170,
+   "text": "⚠️ مهلت ثبت‌نام تغییر کرد!\n\nUniversity: Università Degli Studi Di Napoli Federico II\nFormat: CENT@UNI\nCity: NAPOLI\nExam Date: 12/01/2027\n\nPrevious deadline: 06/01/2027\nNew deadline: 07/01/2027\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
+  },
+  {
+   "id": 171,
+   "text": "⚠️ مهلت ثبت‌نام تغییر کرد!\n\nUniversity: Universita' Degli Studi di Trieste\nFormat: CENT@UNI\nCity: TRIESTE\nExam Date: 12/01/2027\n\nPrevious deadline: 06/01/2027\nNew deadline: 07/01/2027\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
+  },
+  {
+   "id": 172,
+   "text": "⚠️ مهلت ثبت‌نام تغییر کرد!\n\nUniversity: Politecnico di Torino\nFormat: CENT@UNI\nCity: TORINO\nExam Date: 12/01/2027\n\nPrevious deadline: 06/01/2027\nNew deadline: 07/01/2027\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
+  },
+  {
+   "id": 173,
+   "text": "⚠️ مهلت ثبت‌نام تغییر کرد!\n\nUniversity: Politecnico di Torino\nFormat: CENT@UNI\nCity: TASHKENT\nExam Date: 12/01/2027\n\nPrevious deadline: 06/01/2027\nNew deadline: 07/01/2027\n\nView official calendar:\nhttps://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
+   "tries": 0,
+   "silent": false
   }
  ],
- "next_id": 164,
+ "next_id": 174,
  "pending_empty": 0,
  "consecutive_failures": 0,
  "last_error_notice": null,
